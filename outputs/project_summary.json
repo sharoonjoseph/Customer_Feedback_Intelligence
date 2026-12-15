@@ -1,0 +1,30 @@
+{
+    "Project": "Customer Feedback Intelligence System",
+    "Dataset": "Womens Clothing E-Commerce Reviews (1).csv",
+    "Original Records": 23486,
+    "Cleaned Records": 22640,
+    "Training Records": 18112,
+    "Testing Records": 4528,
+    "Sentiment Classes": [
+        "Positive",
+        "Negative",
+        "Neutral"
+    ],
+    "Feedback Categories": [
+        "Product Quality",
+        "Delivery and Logistics",
+        "Pricing",
+        "Customer Service",
+        "Returns and Refunds",
+        "Other"
+    ],
+    "Models Compared": [
+        "Naive Bayes",
+        "Logistic Regression"
+    ],
+    "Selected Model": "Logistic Regression",
+    "Accuracy": 0.7845,
+    "Precision": 0.8257,
+    "Recall": 0.7845,
+    "F1 Score": 0.8012
+}
